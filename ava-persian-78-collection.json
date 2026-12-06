@@ -1,0 +1,1295 @@
+{
+  "schema": "brick-sticker-studio.collection",
+  "version": 1,
+  "name": "آوا · ۷۸ واژهٔ تصویری",
+  "locale": "fa-IR",
+  "description": "Ava's six themed Persian vocabulary groups. Each entry includes a compact, self-contained SVG pictogram.",
+  "layout": {
+    "paper": "letter",
+    "piece": "b22",
+    "widthMm": 30,
+    "heightMm": 17,
+    "marginMm": 6.35,
+    "gapMm": 2,
+    "calibrationRuler": true,
+    "columns": 6,
+    "rows": 13,
+    "total": 78
+  },
+  "groups": [
+    {
+      "name": "بدن من",
+      "count": 13
+    },
+    {
+      "name": "محلهٔ من",
+      "count": 13
+    },
+    {
+      "name": "باغچه",
+      "count": 13
+    },
+    {
+      "name": "فضا",
+      "count": 13
+    },
+    {
+      "name": "جانوران",
+      "count": 13
+    },
+    {
+      "name": "زندگی روزمره",
+      "count": 13
+    }
+  ],
+  "entries": [
+    {
+      "id": "ava",
+      "text": "آوا",
+      "group": "بدن من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"آوا\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">👧</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#FCE5D4",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "me",
+      "text": "من",
+      "group": "بدن من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"من\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🙋</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#FCE5D4",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "eye",
+      "text": "چشم",
+      "group": "بدن من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"چشم\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">👁️</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#FCE5D4",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "ear",
+      "text": "گوش",
+      "group": "بدن من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"گوش\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">👂</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#FCE5D4",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "nose",
+      "text": "بینی",
+      "group": "بدن من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"بینی\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">👃</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#FCE5D4",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "mouth",
+      "text": "دهان",
+      "group": "بدن من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"دهان\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">👄</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#FCE5D4",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "tooth",
+      "text": "دندان",
+      "group": "بدن من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"دندان\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🦷</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#FCE5D4",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "tongue",
+      "text": "زبان",
+      "group": "بدن من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"زبان\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">👅</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#FCE5D4",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "hand",
+      "text": "دست",
+      "group": "بدن من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"دست\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">✋</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#FCE5D4",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "foot",
+      "text": "پا",
+      "group": "بدن من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"پا\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🦶</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#FCE5D4",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "finger",
+      "text": "انگشت",
+      "group": "بدن من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"انگشت\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">☝️</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#FCE5D4",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "hair",
+      "text": "مو",
+      "group": "بدن من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"مو\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">💇</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#FCE5D4",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "head",
+      "text": "سر",
+      "group": "بدن من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"سر\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🙂</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#FCE5D4",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "flower-shop",
+      "text": "گل‌فروشی",
+      "group": "محلهٔ من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"گل‌فروشی\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🌷</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#DDECF3",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 60
+      }
+    },
+    {
+      "id": "bakery",
+      "text": "نانوایی",
+      "group": "محلهٔ من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"نانوایی\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🥖</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#DDECF3",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 60
+      }
+    },
+    {
+      "id": "fruit-shop",
+      "text": "میوه‌فروشی",
+      "group": "محلهٔ من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"میوه‌فروشی\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🍎</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#DDECF3",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 54
+      }
+    },
+    {
+      "id": "library",
+      "text": "کتابخانه",
+      "group": "محلهٔ من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"کتابخانه\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">📚</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#DDECF3",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 60
+      }
+    },
+    {
+      "id": "park",
+      "text": "پارک",
+      "group": "محلهٔ من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"پارک\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🌳</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#DDECF3",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "school",
+      "text": "مدرسه",
+      "group": "محلهٔ من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"مدرسه\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🏫</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#DDECF3",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "hospital",
+      "text": "بیمارستان",
+      "group": "محلهٔ من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"بیمارستان\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🏥</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#DDECF3",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 54
+      }
+    },
+    {
+      "id": "home",
+      "text": "خانه",
+      "group": "محلهٔ من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"خانه\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🏠</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#DDECF3",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "playground",
+      "text": "بازیگاه",
+      "group": "محلهٔ من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"بازیگاه\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🛝</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#DDECF3",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 60
+      }
+    },
+    {
+      "id": "station",
+      "text": "ایستگاه",
+      "group": "محلهٔ من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"ایستگاه\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🚉</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#DDECF3",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 60
+      }
+    },
+    {
+      "id": "fire-station",
+      "text": "آتش‌نشانی",
+      "group": "محلهٔ من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"آتش‌نشانی\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🚒</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#DDECF3",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 54
+      }
+    },
+    {
+      "id": "pizza",
+      "text": "پیتزا",
+      "group": "محلهٔ من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"پیتزا\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🍕</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#DDECF3",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "cafe",
+      "text": "کافه",
+      "group": "محلهٔ من",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"کافه\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">☕</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#DDECF3",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "flower",
+      "text": "گل",
+      "group": "باغچه",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"گل\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🌸</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E1F0D5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "tree",
+      "text": "درخت",
+      "group": "باغچه",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"درخت\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🌳</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E1F0D5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "leaf",
+      "text": "برگ",
+      "group": "باغچه",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"برگ\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🍃</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E1F0D5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "seed",
+      "text": "دانه",
+      "group": "باغچه",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"دانه\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🌱</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E1F0D5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "root",
+      "text": "ریشه",
+      "group": "باغچه",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"ریشه\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🫚</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E1F0D5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "stem",
+      "text": "ساقه",
+      "group": "باغچه",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"ساقه\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🌿</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E1F0D5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "rose",
+      "text": "رز",
+      "group": "باغچه",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"رز\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🌹</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E1F0D5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "tulip",
+      "text": "لاله",
+      "group": "باغچه",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"لاله\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🌷</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E1F0D5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "sunflower",
+      "text": "آفتابگردان",
+      "group": "باغچه",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"آفتابگردان\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🌻</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E1F0D5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 54
+      }
+    },
+    {
+      "id": "cactus",
+      "text": "کاکتوس",
+      "group": "باغچه",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"کاکتوس\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🌵</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E1F0D5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "grass",
+      "text": "چمن",
+      "group": "باغچه",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"چمن\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🌾</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E1F0D5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "apple-tree",
+      "text": "سیب",
+      "group": "باغچه",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"سیب\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🍎</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E1F0D5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "pine",
+      "text": "کاج",
+      "group": "باغچه",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"کاج\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🌲</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E1F0D5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "sun",
+      "text": "خورشید",
+      "group": "فضا",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"خورشید\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">☀️</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E6E0F5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "moon",
+      "text": "ماه",
+      "group": "فضا",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"ماه\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🌙</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E6E0F5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "earth",
+      "text": "زمین",
+      "group": "فضا",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"زمین\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🌍</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E6E0F5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "mercury",
+      "text": "عطارد",
+      "group": "فضا",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"عطارد\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🪐</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E6E0F5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "venus",
+      "text": "زهره",
+      "group": "فضا",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"زهره\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🟡</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E6E0F5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "mars",
+      "text": "مریخ",
+      "group": "فضا",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"مریخ\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🔴</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E6E0F5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "jupiter",
+      "text": "مشتری",
+      "group": "فضا",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"مشتری\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🟠</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E6E0F5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "saturn",
+      "text": "زحل",
+      "group": "فضا",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"زحل\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🪐</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E6E0F5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "uranus",
+      "text": "اورانوس",
+      "group": "فضا",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"اورانوس\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🔵</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E6E0F5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 60
+      }
+    },
+    {
+      "id": "neptune",
+      "text": "نپتون",
+      "group": "فضا",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"نپتون\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🔷</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E6E0F5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "star",
+      "text": "ستاره",
+      "group": "فضا",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"ستاره\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">⭐</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E6E0F5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "rocket",
+      "text": "موشک",
+      "group": "فضا",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"موشک\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🚀</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E6E0F5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "solar-system",
+      "text": "منظومه",
+      "group": "فضا",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"منظومه\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🌌</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#E6E0F5",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "rabbit",
+      "text": "خرگوش",
+      "group": "جانوران",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"خرگوش\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🐰</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8DEE2",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "mouse",
+      "text": "موش",
+      "group": "جانوران",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"موش\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🐭</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8DEE2",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "hedgehog",
+      "text": "جوجه‌تیغی",
+      "group": "جانوران",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"جوجه‌تیغی\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🦔</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8DEE2",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 54
+      }
+    },
+    {
+      "id": "cat",
+      "text": "گربه",
+      "group": "جانوران",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"گربه\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🐱</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8DEE2",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "dog",
+      "text": "سگ",
+      "group": "جانوران",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"سگ\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🐶</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8DEE2",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "elephant",
+      "text": "فیل",
+      "group": "جانوران",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"فیل\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🐘</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8DEE2",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "giraffe",
+      "text": "زرافه",
+      "group": "جانوران",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"زرافه\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🦒</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8DEE2",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "lion",
+      "text": "شیر",
+      "group": "جانوران",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"شیر\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🦁</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8DEE2",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "bear",
+      "text": "خرس",
+      "group": "جانوران",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"خرس\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🐻</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8DEE2",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "butterfly",
+      "text": "پروانه",
+      "group": "جانوران",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"پروانه\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🦋</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8DEE2",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "bee",
+      "text": "زنبور",
+      "group": "جانوران",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"زنبور\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🐝</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8DEE2",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "turtle",
+      "text": "لاک‌پشت",
+      "group": "جانوران",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"لاک‌پشت\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🐢</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8DEE2",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 60
+      }
+    },
+    {
+      "id": "fish",
+      "text": "ماهی",
+      "group": "جانوران",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"ماهی\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🐟</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8DEE2",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "book",
+      "text": "کتاب",
+      "group": "زندگی روزمره",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"کتاب\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">📘</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8E9C9",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "pencil",
+      "text": "مداد",
+      "group": "زندگی روزمره",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"مداد\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">✏️</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8E9C9",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "clock",
+      "text": "ساعت",
+      "group": "زندگی روزمره",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"ساعت\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🕒</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8E9C9",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "bed",
+      "text": "تخت",
+      "group": "زندگی روزمره",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"تخت\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🛏️</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8E9C9",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "toothbrush",
+      "text": "مسواک",
+      "group": "زندگی روزمره",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"مسواک\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🪥</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8E9C9",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "shoe",
+      "text": "کفش",
+      "group": "زندگی روزمره",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"کفش\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">👟</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8E9C9",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "umbrella",
+      "text": "چتر",
+      "group": "زندگی روزمره",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"چتر\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">☂️</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8E9C9",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "ball",
+      "text": "توپ",
+      "group": "زندگی روزمره",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"توپ\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">⚽</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8E9C9",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "doll",
+      "text": "عروسک",
+      "group": "زندگی روزمره",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"عروسک\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🧸</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8E9C9",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "backpack",
+      "text": "کوله",
+      "group": "زندگی روزمره",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"کوله\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🎒</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8E9C9",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "bicycle",
+      "text": "دوچرخه",
+      "group": "زندگی روزمره",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"دوچرخه\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🚲</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8E9C9",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "train",
+      "text": "قطار",
+      "group": "زندگی روزمره",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"قطار\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">🚆</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8E9C9",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 68
+      }
+    },
+    {
+      "id": "airplane",
+      "text": "هواپیما",
+      "group": "زندگی روزمره",
+      "clipart": {
+        "format": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"هواپیما\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#fff\" opacity=\".42\"/><text x=\"50\" y=\"69\" text-anchor=\"middle\" font-size=\"66\">✈️</text></svg>"
+      },
+      "style": {
+        "font": "Estedad",
+        "background": "#F8E9C9",
+        "foreground": "#243B32",
+        "border": "#365549",
+        "textScale": 60
+      }
+    }
+  ]
+}
