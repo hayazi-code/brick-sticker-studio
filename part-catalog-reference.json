@@ -1,0 +1,652 @@
+{
+  "schema_version": 1,
+  "title": "DUPLO sticker surface starter catalog",
+  "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1",
+  "geometry_library": "https://library.ldraw.org/library/updates/complete.zip",
+  "license_reference": "https://www.ldraw.org/docs-main/licenses/legal-info.html",
+  "scope": "Curated subset of LDraw index, not full DUPLO catalog. IDs are LDraw filenames, not verified BrickLink equivalents. Cut sizes are estimates from existing studio defaults, not extracted from geometry.",
+  "parts": [
+    {
+      "ldraw_id": "3437.dat",
+      "name": "2 × 2 brick",
+      "category": "brick",
+      "sticker_faces": [
+        {
+          "face": "front",
+          "width_mm": 30,
+          "height_mm": 17,
+          "shape": "rectangle"
+        },
+        {
+          "face": "back",
+          "width_mm": 30,
+          "height_mm": 17,
+          "shape": "rectangle"
+        },
+        {
+          "face": "left",
+          "width_mm": 30,
+          "height_mm": 17,
+          "shape": "rectangle"
+        },
+        {
+          "face": "right",
+          "width_mm": 30,
+          "height_mm": 17,
+          "shape": "rectangle"
+        }
+      ],
+      "status": "estimated_cut_size",
+      "notes": "Nominal grid minus 2 mm; verify on physical piece before printing.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "87084.dat",
+      "name": "2 × 3 brick",
+      "category": "brick",
+      "sticker_faces": [
+        {
+          "face": "front",
+          "width_mm": 46,
+          "height_mm": 17,
+          "shape": "rectangle"
+        },
+        {
+          "face": "back",
+          "width_mm": 46,
+          "height_mm": 17,
+          "shape": "rectangle"
+        },
+        {
+          "face": "left",
+          "width_mm": 30,
+          "height_mm": 17,
+          "shape": "rectangle"
+        },
+        {
+          "face": "right",
+          "width_mm": 30,
+          "height_mm": 17,
+          "shape": "rectangle"
+        }
+      ],
+      "status": "estimated_cut_size",
+      "notes": "Nominal grid minus 2 mm; verify on physical piece before printing.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "3011.dat",
+      "name": "2 × 4 brick",
+      "category": "brick",
+      "sticker_faces": [
+        {
+          "face": "front",
+          "width_mm": 62,
+          "height_mm": 17,
+          "shape": "rectangle"
+        },
+        {
+          "face": "back",
+          "width_mm": 62,
+          "height_mm": 17,
+          "shape": "rectangle"
+        },
+        {
+          "face": "left",
+          "width_mm": 30,
+          "height_mm": 17,
+          "shape": "rectangle"
+        },
+        {
+          "face": "right",
+          "width_mm": 30,
+          "height_mm": 17,
+          "shape": "rectangle"
+        }
+      ],
+      "status": "estimated_cut_size",
+      "notes": "Nominal grid minus 2 mm; verify on physical piece before printing.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "2300.dat",
+      "name": "2 × 6 brick",
+      "category": "brick",
+      "sticker_faces": [
+        {
+          "face": "front",
+          "width_mm": 94,
+          "height_mm": 17,
+          "shape": "rectangle"
+        },
+        {
+          "face": "back",
+          "width_mm": 94,
+          "height_mm": 17,
+          "shape": "rectangle"
+        },
+        {
+          "face": "left",
+          "width_mm": 30,
+          "height_mm": 17,
+          "shape": "rectangle"
+        },
+        {
+          "face": "right",
+          "width_mm": 30,
+          "height_mm": 17,
+          "shape": "rectangle"
+        }
+      ],
+      "status": "estimated_cut_size",
+      "notes": "Nominal grid minus 2 mm; verify on physical piece before printing.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "4199.dat",
+      "name": "2 × 8 brick",
+      "category": "brick",
+      "sticker_faces": [
+        {
+          "face": "front",
+          "width_mm": 126,
+          "height_mm": 17,
+          "shape": "rectangle"
+        },
+        {
+          "face": "back",
+          "width_mm": 126,
+          "height_mm": 17,
+          "shape": "rectangle"
+        },
+        {
+          "face": "left",
+          "width_mm": 30,
+          "height_mm": 17,
+          "shape": "rectangle"
+        },
+        {
+          "face": "right",
+          "width_mm": 30,
+          "height_mm": 17,
+          "shape": "rectangle"
+        }
+      ],
+      "status": "estimated_cut_size",
+      "notes": "Nominal grid minus 2 mm; verify on physical piece before printing.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "2291.dat",
+      "name": "2 × 10 brick",
+      "category": "brick",
+      "sticker_faces": [
+        {
+          "face": "front",
+          "width_mm": 158,
+          "height_mm": 17,
+          "shape": "rectangle"
+        },
+        {
+          "face": "back",
+          "width_mm": 158,
+          "height_mm": 17,
+          "shape": "rectangle"
+        },
+        {
+          "face": "left",
+          "width_mm": 30,
+          "height_mm": 17,
+          "shape": "rectangle"
+        },
+        {
+          "face": "right",
+          "width_mm": 30,
+          "height_mm": 17,
+          "shape": "rectangle"
+        }
+      ],
+      "status": "estimated_cut_size",
+      "notes": "Nominal grid minus 2 mm; verify on physical piece before printing.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "31110.dat",
+      "name": "2 × 2 × 2 brick",
+      "category": "brick",
+      "sticker_faces": [
+        {
+          "face": "front",
+          "width_mm": 30,
+          "height_mm": 36,
+          "shape": "rectangle"
+        },
+        {
+          "face": "back",
+          "width_mm": 30,
+          "height_mm": 36,
+          "shape": "rectangle"
+        },
+        {
+          "face": "left",
+          "width_mm": 30,
+          "height_mm": 36,
+          "shape": "rectangle"
+        },
+        {
+          "face": "right",
+          "width_mm": 30,
+          "height_mm": 36,
+          "shape": "rectangle"
+        }
+      ],
+      "status": "estimated_cut_size",
+      "notes": "Nominal grid minus 2 mm; verify on physical piece before printing.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "31111.dat",
+      "name": "2 × 4 × 2 brick",
+      "category": "brick",
+      "sticker_faces": [
+        {
+          "face": "front",
+          "width_mm": 62,
+          "height_mm": 36,
+          "shape": "rectangle"
+        },
+        {
+          "face": "back",
+          "width_mm": 62,
+          "height_mm": 36,
+          "shape": "rectangle"
+        },
+        {
+          "face": "left",
+          "width_mm": 30,
+          "height_mm": 36,
+          "shape": "rectangle"
+        },
+        {
+          "face": "right",
+          "width_mm": 30,
+          "height_mm": 36,
+          "shape": "rectangle"
+        }
+      ],
+      "status": "estimated_cut_size",
+      "notes": "Nominal grid minus 2 mm; verify on physical piece before printing.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "4066a.dat",
+      "name": "1 × 2 × 2 brick",
+      "category": "brick",
+      "sticker_faces": [
+        {
+          "face": "front",
+          "width_mm": 30,
+          "height_mm": 36,
+          "shape": "rectangle"
+        },
+        {
+          "face": "back",
+          "width_mm": 30,
+          "height_mm": 36,
+          "shape": "rectangle"
+        },
+        {
+          "face": "left",
+          "width_mm": 14,
+          "height_mm": 36,
+          "shape": "rectangle"
+        },
+        {
+          "face": "right",
+          "width_mm": 14,
+          "height_mm": 36,
+          "shape": "rectangle"
+        }
+      ],
+      "status": "estimated_cut_size",
+      "notes": "Nominal grid minus 2 mm; verify on physical piece before printing.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "4066b.dat",
+      "name": "1 × 2 × 2 brick",
+      "category": "brick",
+      "sticker_faces": [
+        {
+          "face": "front",
+          "width_mm": 30,
+          "height_mm": 36,
+          "shape": "rectangle"
+        },
+        {
+          "face": "back",
+          "width_mm": 30,
+          "height_mm": 36,
+          "shape": "rectangle"
+        },
+        {
+          "face": "left",
+          "width_mm": 14,
+          "height_mm": 36,
+          "shape": "rectangle"
+        },
+        {
+          "face": "right",
+          "width_mm": 14,
+          "height_mm": 36,
+          "shape": "rectangle"
+        }
+      ],
+      "status": "estimated_cut_size",
+      "notes": "Nominal grid minus 2 mm; verify on physical piece before printing.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "42657.dat",
+      "name": "1 × 2 × 2 brick",
+      "category": "brick",
+      "sticker_faces": [
+        {
+          "face": "front",
+          "width_mm": 30,
+          "height_mm": 36,
+          "shape": "rectangle"
+        },
+        {
+          "face": "back",
+          "width_mm": 30,
+          "height_mm": 36,
+          "shape": "rectangle"
+        },
+        {
+          "face": "left",
+          "width_mm": 14,
+          "height_mm": 36,
+          "shape": "rectangle"
+        },
+        {
+          "face": "right",
+          "width_mm": 14,
+          "height_mm": 36,
+          "shape": "rectangle"
+        }
+      ],
+      "status": "estimated_cut_size",
+      "notes": "Nominal grid minus 2 mm; verify on physical piece before printing.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "6309.dat",
+      "name": "2 × 2 smooth tile",
+      "category": "tile",
+      "sticker_faces": [
+        {
+          "face": "top",
+          "width_mm": 30,
+          "height_mm": 30,
+          "shape": "rectangle"
+        }
+      ],
+      "status": "estimated_cut_size",
+      "notes": "Nominal grid minus 2 mm; verify on physical piece before printing.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "2756.dat",
+      "name": "2 × 2 × 1 tile",
+      "category": "tile",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "31465.dat",
+      "name": "4 × 6 edge-studded tile",
+      "category": "tile",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "3808.dat",
+      "name": "2 × 4 half-round tile",
+      "category": "tile",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "11170.dat",
+      "name": "2 × 2 curved-front brick",
+      "category": "curved",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "3664.dat",
+      "name": "2 × 2 tall rounded-top brick",
+      "category": "curved",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "98223.dat",
+      "name": "2 × 4 rounded-top brick",
+      "category": "curved",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "4198.dat",
+      "name": "2 × 4 tall round-ended brick",
+      "category": "curved",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "2302.dat",
+      "name": "2 × 3 rounded-top brick",
+      "category": "curved",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "6474.dat",
+      "name": "2 × 2 low slope",
+      "category": "slope",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "63871.dat",
+      "name": "2 × 3 tall slope",
+      "category": "slope",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "29303.dat",
+      "name": "4 × 2 double slope",
+      "category": "slope",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "11344.dat",
+      "name": "2 × 3 curved slope",
+      "category": "slope",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "15580.dat",
+      "name": "2 × 3 textured roof slope",
+      "category": "slope",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "18814.dat",
+      "name": "4 × 4 textured roof slope",
+      "category": "slope",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "40666.dat",
+      "name": "2 × 4 plate",
+      "category": "plate",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "98233.dat",
+      "name": "2 × 6 plate",
+      "category": "plate",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "44524.dat",
+      "name": "2 × 8 plate",
+      "category": "plate",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "25549.dat",
+      "name": "4 × 6 plate",
+      "category": "plate",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "6396.dat",
+      "name": "Container side panel",
+      "category": "panel",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "6428.dat",
+      "name": "Angled gauge panel",
+      "category": "panel",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "15582.dat",
+      "name": "Rounded single-pane insert",
+      "category": "panel",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "4248.dat",
+      "name": "Arched porthole door",
+      "category": "door",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "27382.dat",
+      "name": "Door with opening",
+      "category": "door",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "31021.dat",
+      "name": "1 × 6 fence",
+      "category": "panel",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "24179.dat",
+      "name": "4 × 4 cabin",
+      "category": "vehicle",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "15793.dat",
+      "name": "Wavy flag",
+      "category": "sign",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "4913.dat",
+      "name": "Tall signpost",
+      "category": "sign",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    },
+    {
+      "ldraw_id": "27395.dat",
+      "name": "2 × 4 cabinet",
+      "category": "panel",
+      "sticker_faces": [],
+      "status": "geometry_review_required",
+      "notes": "No sticker size assigned; inspect planar surfaces and measure.",
+      "source": "https://www.brickhub.org/p/class.php?class=Duplo&path=1"
+    }
+  ]
+}
